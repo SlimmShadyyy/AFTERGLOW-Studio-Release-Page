@@ -1,0 +1,86 @@
+// Release metadata, stems, scene timestamps, credits, and distribution links
+export const RELEASE_DATA = {
+  catalogId: 'MF-004',
+  edition: 'FIRST PRESSING // 2026',
+  studio: 'MONO//FORM',
+  studioTagline: 'AI FILM & SOUND LAB',
+  title: 'AFTERGLOW',
+  subtitle: 'SIGNAL // 04',
+  format: 'SHORT FILM (03:12) + SINGLE (24-BIT)',
+  releaseDate: '2026.12.11',
+  bpm: 112,
+  musicalKey: 'F# MIN',
+  aspectRatio: '2.39:1 ANAMORPHIC',
+  durationSec: 192, // 03:12
+  logline:
+    'A lone frequency archivist tunes an abandoned brutalist relay station at dusk, uncovering generative echoes left behind by an earlier civilization.',
+  youtubeEmbedId: 'jfKfPfyJRdk', // Optional fallback real embed ID or toggleable studio reel
+  stems: [
+    { id: 'synth', label: '01 SYNTH', color: '#FF4A1C', desc: 'Prophet-style poly pad & arpeggio' },
+    { id: 'bass', label: '02 SUB', color: '#1A1A1A', desc: 'Analog saw sub-bass pulse' },
+    { id: 'pulse', label: '03 CLOCK', color: '#3B6E8C', desc: '112 BPM mechanical percussion' },
+    { id: 'texture', label: '04 TAPE', color: '#8A8880', desc: 'Reel hiss & harmonic shimmer' },
+  ],
+  chapters: [
+    { time: 0, code: '00:00', title: 'CARRIER WAVE', note: 'Concrete exterior, 16mm fog & sub-harmonic drone' },
+    { time: 38, code: '00:38', title: 'IGNITION', note: 'Relay array powers on; 112 BPM clock locks' },
+    { time: 94, code: '01:34', title: 'RESONANCE', note: 'Generative light beams sweep the main hall' },
+    { time: 148, code: '02:28', title: 'AFTERGLOW', note: 'Tape saturation peak & slow fade to amber' },
+  ],
+  credits: [
+    { role: 'DIRECTED & EDITED BY', name: 'MONO//FORM LAB', code: 'DIR-01' },
+    { role: 'SCORE & SYNTHESIS', name: 'K. VANCE & OP-FIELD', code: 'SND-02' },
+    { role: 'VISUAL PIPELINE', name: 'DIFFUSION 16MM // COMFY', code: 'GEN-03' },
+    { role: 'SOUND DESIGN & FOLEY', name: 'TAPE LOOP ARCHIVE', code: 'SFX-04' },
+    { role: 'COLOR & GRAIN', name: 'KODAK 2383 LUT', code: 'CLR-05' },
+    { role: 'MASTERING', name: 'BERLIN STUDIO B (-9 LUFS)', code: 'MST-06' },
+  ],
+  links: [
+    {
+      id: 'spotify',
+      label: 'SPOTIFY',
+      sub: 'STREAM 24-BIT',
+      url: 'https://open.spotify.com/',
+      shortcut: '1',
+      accent: false,
+    },
+    {
+      id: 'apple',
+      label: 'APPLE MUSIC',
+      sub: 'SPATIAL AUDIO',
+      url: 'https://music.apple.com/',
+      shortcut: '2',
+      accent: false,
+    },
+    {
+      id: 'youtube',
+      label: 'YOUTUBE',
+      sub: '4K FILM PREMIERE',
+      url: 'https://www.youtube.com/',
+      shortcut: '3',
+      accent: true,
+    },
+    {
+      id: 'bandcamp',
+      label: 'BANDCAMP',
+      sub: 'WAV + STEMS',
+      url: 'https://bandcamp.com/',
+      shortcut: '4',
+      accent: false,
+    },
+    {
+      id: 'letterboxd',
+      label: 'LETTERBOXD',
+      sub: 'FILM ENTRY',
+      url: 'https://letterboxd.com/',
+      shortcut: '5',
+      accent: false,
+    },
+  ],
+  pipelineNotes: [
+    { label: 'AUDIO ENGINE', value: 'Web Audio API 4-Stem Poly Synth + Low-Pass Tape Filter' },
+    { label: 'FRAME GEN', value: '24fps Anamorphic Keyframes + Optical Flow Interpolation' },
+    { label: 'HARDWARE REF', value: 'Field-Recorded Cassette Saturation & Analog Clock Sync' },
+    { label: 'DELIVERY', value: 'Responsive Single-Page Chassis (Desktop 12-Col / Mobile Stack)' },
+  ],
+};
